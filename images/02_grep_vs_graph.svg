@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="gtitle gdesc">
+<title id="gtitle">Grep and guess, or ask the graph once</title><desc id="gdesc">Without JIGH an agent greps and reads file after file and spends much of its context; with JIGH one jigh find call returns three ranked results with evidence and spends little context</desc>
+<style>
+.gbg{fill:#ffffff;stroke:#d0d7de}.gt{fill:#1f2328;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.gm{fill:#59636e}
+.gmono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gbox{fill:#f6f8fa;stroke:#d0d7de}.gln{stroke:#8c959f;fill:none}.gar{fill:#8c959f}
+.gac{fill:#fff1e6;stroke:#e8590c}.gact{fill:#b8460a}.gacl{stroke:#e8590c;fill:none}.gacf{fill:#e8590c}
+.gok{fill:#e6f4ea;stroke:#2da44e}.gokt{fill:#1a7f37}.gwarn{fill:#fff8c5;stroke:#bf8700}.gwt{fill:#9a6700}
+.gbad{fill:#ffebe9;stroke:#cf222e}.gbadt{fill:#cf222e}.gbadf{fill:#cf222e}.gokf{fill:#2da44e}
+@media (prefers-color-scheme: dark){.gbg{fill:#0d1117;stroke:#3d444d}.gt{fill:#e6edf3}.gm{fill:#9198a1}
+.gbox{fill:#151b23;stroke:#3d444d}.gln{stroke:#656c76}.gar{fill:#656c76}.gac{fill:#3d1d0a;stroke:#f0883e}.gact{fill:#ffa657}
+.gacl{stroke:#f0883e}.gacf{fill:#f0883e}.gok{fill:#0f2a19;stroke:#2ea043}.gokt{fill:#3fb950}.gwarn{fill:#2e2507;stroke:#d29922}
+.gwt{fill:#e3b341}.gbad{fill:#3b1219;stroke:#f85149}.gbadt{fill:#ff7b72}.gbadf{fill:#f85149}.gokf{fill:#3fb950}}
+</style>
+<defs><marker id="ga" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="gar"/></marker><marker id="gb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="gacf"/></marker></defs>
+<rect x="0.75" y="0.75" width="958.5" height="358.5" rx="16" class="gbg" stroke-width="1.5"/>
+<text x="32" y="46" font-size="22" font-weight="600" text-anchor="start" class="gt">Grep and guess, or ask the graph once</text>
+<text x="32" y="72" font-size="14" font-weight="400" text-anchor="start" class="gt gm">The same question in two sessions. An illustration: the Phase 1 gate measures the real numbers.</text>
+<rect x="32" y="92" width="430" height="240" rx="10" class="gbox" stroke-width="1.5"/>
+<text x="52" y="122" font-size="15" font-weight="600" text-anchor="start" class="gbadt">Without JIGH</text>
+<text x="52" y="150" font-size="12" font-weight="400" text-anchor="start" class="gt gmono">$ grep -r &quot;retry&quot; src/</text>
+<text x="52" y="171" font-size="12" font-weight="400" text-anchor="start" class="gt gmono">$ read src/api/hooks.ts</text>
+<text x="52" y="192" font-size="12" font-weight="400" text-anchor="start" class="gt gmono">$ read src/lib/http.ts</text>
+<text x="52" y="213" font-size="12" font-weight="400" text-anchor="start" class="gt gmono">$ grep -r &quot;backoff&quot; .</text>
+<text x="52" y="234" font-size="12" font-weight="400" text-anchor="start" class="gt gmono">$ read docs/old-notes.md</text>
+<text x="52" y="255" font-size="12" font-weight="400" text-anchor="start" class="gt gmono">$ read src/hooks/retry.ts</text>
+<text x="52" y="276" font-size="12" font-weight="400" text-anchor="start" class="gt gm">… and again next session</text>
+<text x="52" y="308" font-size="12" font-weight="400" text-anchor="start" class="gt gm">context spent</text>
+<rect x="150" y="298" width="290" height="12" rx="6" class="gbox" stroke-width="1.5"/>
+<rect x="150" y="298" width="250" height="12" rx="6" class="gbadf"/>
+<rect x="498" y="92" width="430" height="240" rx="10" class="gbox" stroke-width="1.5"/>
+<text x="518" y="122" font-size="15" font-weight="600" text-anchor="start" class="gokt">With JIGH</text>
+<text x="518" y="152" font-size="12" font-weight="400" text-anchor="start" class="gt gmono">$ jigh find &quot;how do we retry webhooks?&quot;</text>
+<text x="534" y="180" font-size="11.5" font-weight="400" text-anchor="start" class="gt gmono">1  rules/webhooks.md:12</text>
+<text x="760" y="180" font-size="11.5" font-weight="400" text-anchor="start" class="gt gm gmono">rule</text>
+<text x="534" y="201" font-size="11.5" font-weight="400" text-anchor="start" class="gt gmono">2  src/hooks/retry.ts:40</text>
+<text x="760" y="201" font-size="11.5" font-weight="400" text-anchor="start" class="gt gm gmono">symbol</text>
+<text x="534" y="222" font-size="11.5" font-weight="400" text-anchor="start" class="gt gmono">3  lessons/429.md</text>
+<text x="760" y="222" font-size="11.5" font-weight="400" text-anchor="start" class="gt gm gmono">lesson</text>
+<text x="518" y="258" font-size="14" font-weight="600" text-anchor="start" class="gokt">One call. Evidence attached.</text>
+<text x="518" y="308" font-size="12" font-weight="400" text-anchor="start" class="gt gm">context spent</text>
+<rect x="616" y="298" width="290" height="12" rx="6" class="gbox" stroke-width="1.5"/>
+<rect x="616" y="298" width="40" height="12" rx="6" class="gokf"/>
+</svg>

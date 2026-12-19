@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 894" width="960" height="894" role="img" aria-labelledby="mtitle mdesc">
+<title id="mtitle">How JIGH maps the connections between files</title><desc id="mdesc">Two examples. In markdown, the id in the frontmatter names a node and a [[link]] to another file becomes a links_to edge: doc:about-this-example links to doc:webhook-retries and to a decision, and doc:webhook-retries and lesson:cap-the-backoff link to each other. In code, functions, types and methods become symbol nodes and their relations become edges: Square.area calls square_of, Square defines the method Square.area and implements Shape, total_area uses Shape, and the doc doc:squares links to the symbol square_of. Links resolve by id, alias or title, every node keeps its file and line range, and edges are walked both ways.</desc>
+<style>
+.mbg{fill:#ffffff;stroke:#d0d7de}.mt{fill:#1f2328;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mm{fill:#59636e}
+.mmono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.mbox{fill:#f6f8fa;stroke:#d0d7de}.mcard{fill:#ffffff;stroke:#d0d7de}
+.mnode{fill:#ffffff;stroke:#afb8c1}.mhl{stroke:#d0d7de;fill:none}.mln{stroke:#8c959f;fill:none}.mar{fill:#8c959f}
+.mnf{fill:#ffffff;stroke:#8c959f}.mnt{fill:#59636e}
+.mof{fill:#fff1e6;stroke:#e8590c}.mot{fill:#b8460a}.mol{stroke:#e8590c;fill:none}.moa{fill:#e8590c}.mob{fill:#fff1e6}
+.mbf{fill:#ddf4ff;stroke:#0969da}.mbt{fill:#0550ae}.mbl{stroke:#0969da;fill:none}.mba{fill:#0969da}.mbb{fill:#ddf4ff}
+@media (prefers-color-scheme: dark){.mbg{fill:#0d1117;stroke:#3d444d}.mt{fill:#e6edf3}.mm{fill:#9198a1}
+.mbox{fill:#151b23;stroke:#3d444d}.mcard{fill:#0d1117;stroke:#3d444d}.mnode{fill:#0d1117;stroke:#656c76}.mhl{stroke:#3d444d}
+.mln{stroke:#656c76}.mar{fill:#656c76}.mnf{fill:#0d1117;stroke:#656c76}.mnt{fill:#9198a1}
+.mof{fill:#3d1d0a;stroke:#f0883e}.mot{fill:#ffa657}.mol{stroke:#f0883e}.moa{fill:#f0883e}.mob{fill:#3d1d0a}
+.mbf{fill:#121d2f;stroke:#4493f8}.mbt{fill:#79c0ff}.mbl{stroke:#4493f8}.mba{fill:#4493f8}.mbb{fill:#121d2f}}
+</style>
+<defs><marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mar"/></marker><marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="moa"/></marker><marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mba"/></marker></defs>
+<rect x="0.75" y="0.75" width="958.5" height="892.5" rx="16" class="mbg" stroke-width="1.5"/>
+<text x="32" y="46" font-size="22" font-weight="600" text-anchor="start" class="mt">How JIGH maps the connections between files</text>
+<text x="32" y="72" font-size="14" font-weight="400" text-anchor="start" class="mt mm">It reads what is already in your files. A file or a code symbol becomes a node. A link or a code relation becomes a typed edge.</text>
+<rect x="32" y="92" width="896" height="280" rx="10" class="mbox" stroke-width="1.5"/>
+<text x="52" y="122" font-size="15" font-weight="600" text-anchor="start" class="mt">Markdown: the links you write</text>
+<text x="52" y="142" font-size="12" font-weight="400" text-anchor="start" class="mt mm">The id in the frontmatter names the node. A [[link]] to another file becomes a links_to edge.</text>
+<path d="M52 158L908 158" class="mhl" stroke-width="1.5"/>
+<text x="52" y="178" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">in the file</text>
+<text x="414" y="178" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">in the graph</text>
+<text x="832" y="121" font-size="11.5" font-weight="400" text-anchor="end" class="mt mm">edge</text>
+<rect x="840.0" y="107.0" width="68" height="20" rx="10.0" class="mof" stroke-width="1.2"/>
+<text x="874.0" y="120.8" font-size="10.5" font-weight="600" text-anchor="middle" class="mot mmono">links_to</text>
+<rect x="52" y="188" width="300" height="168" rx="8" class="mcard" stroke-width="1.5"/>
+<text x="66" y="207" font-size="11" font-weight="400" text-anchor="start" class="mt mm mmono">docs/webhook-retries.md</text>
+<path d="M52 216L352 216" class="mhl" stroke-width="1.2"/>
+<text x="78" y="236" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">1</text>
+<text x="88" y="236" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan class="mm">---</tspan></text>
+<text x="78" y="254" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">2</text>
+<text x="88" y="254" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan>id: </tspan><tspan font-weight="600">doc:webhook-retries</tspan></text>
+<text x="78" y="272" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">3</text>
+<text x="88" y="272" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan>aliases: [retry policy]</tspan></text>
+<text x="78" y="290" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">4</text>
+<text x="88" y="290" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan class="mm">---</tspan></text>
+<text x="78" y="308" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">5</text>
+<text x="88" y="308" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan># How webhook retries work</tspan></text>
+<text x="78" y="326" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">9</text>
+<text x="88" y="326" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan>## Backoff</tspan></text>
+<rect x="53.5" y="331" width="297" height="18" rx="0" class="mob"/>
+<text x="78" y="344" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">11</text>
+<text x="88" y="344" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan class="mm">… See </tspan><tspan class="mot" font-weight="600">[[lesson:cap-the-backoff]]</tspan><tspan class="mm"> for …</tspan></text>
+<path d="M364 272L401 272" class="mln" stroke-width="2" marker-end="url(#ma)"/>
+<rect x="414" y="204" width="158" height="40" rx="8" class="mnode" stroke-width="1.5"/>
+<text x="493.0" y="221" font-size="11" font-weight="600" text-anchor="middle" class="mt mmono">doc:about-this-example</text>
+<text x="493.0" y="235" font-size="10" font-weight="400" text-anchor="middle" class="mt mm">about-this-example.md:1-22</text>
+<rect x="768" y="204" width="140" height="40" rx="8" class="mnode" stroke-width="1.5"/>
+<text x="838.0" y="221" font-size="11" font-weight="600" text-anchor="middle" class="mt mmono">doc:webhook-retries</text>
+<text x="838.0" y="235" font-size="10" font-weight="400" text-anchor="middle" class="mt mm">webhook-retries.md:1-15</text>
+<rect x="414" y="300" width="230" height="40" rx="8" class="mnode" stroke-width="1.5"/>
+<text x="529.0" y="317" font-size="11" font-weight="600" text-anchor="middle" class="mt mmono">decision:0001-a-queue-for-retries</text>
+<text x="529.0" y="331" font-size="10" font-weight="400" text-anchor="middle" class="mt mm">0001-a-queue-for-retries.md:1-18</text>
+<rect x="750" y="300" width="158" height="40" rx="8" class="mnode" stroke-width="1.5"/>
+<text x="829.0" y="317" font-size="11" font-weight="600" text-anchor="middle" class="mt mmono">lesson:cap-the-backoff</text>
+<text x="829.0" y="331" font-size="10" font-weight="400" text-anchor="middle" class="mt mm">cap-the-backoff.md:1-12</text>
+<path d="M572 224L767 224" class="mln" stroke-width="1.5" marker-end="url(#ma)"/>
+<rect x="637.0" y="215.0" width="66" height="18" rx="9.0" class="mnf" stroke-width="1.2"/>
+<text x="670" y="227.6" font-size="10" font-weight="600" text-anchor="middle" class="mnt mmono">links_to</text>
+<path d="M493 244L493 299" class="mln" stroke-width="1.5" marker-end="url(#ma)"/>
+<rect x="501.0" y="263.0" width="66" height="18" rx="9.0" class="mnf" stroke-width="1.2"/>
+<text x="534.0" y="275.6" font-size="10" font-weight="600" text-anchor="middle" class="mnt mmono">links_to</text>
+<path d="M838 245L838 299" class="mol" stroke-width="1.8" marker-end="url(#mo)" marker-start="url(#mo)"/>
+<rect x="696.0" y="263.0" width="134" height="18" rx="9.0" class="mof" stroke-width="1.2"/>
+<text x="763.0" y="275.6" font-size="10" font-weight="600" text-anchor="middle" class="mot mmono">links_to, both ways</text>
+<rect x="32" y="388" width="896" height="330" rx="10" class="mbox" stroke-width="1.5"/>
+<text x="52" y="418" font-size="15" font-weight="600" text-anchor="start" class="mt">Code: the relations in the source</text>
+<text x="52" y="438" font-size="12" font-weight="400" text-anchor="start" class="mt mm">Functions, types and methods become symbol nodes. JIGH imports them from a code-graph tool, through its CLI.</text>
+<path d="M52 454L908 454" class="mhl" stroke-width="1.5"/>
+<text x="52" y="474" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">in the file</text>
+<text x="414" y="474" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">in the graph</text>
+<rect x="801.0" y="403.0" width="107" height="20" rx="10.0" class="mbf" stroke-width="1.2"/>
+<text x="854.5" y="416.8" font-size="10.5" font-weight="600" text-anchor="middle" class="mbt mmono">defines_method</text>
+<rect x="727.0" y="403.0" width="68" height="20" rx="10.0" class="mbf" stroke-width="1.2"/>
+<text x="761.0" y="416.8" font-size="10.5" font-weight="600" text-anchor="middle" class="mbt mmono">inherits</text>
+<rect x="640.0" y="403.0" width="81" height="20" rx="10.0" class="mbf" stroke-width="1.2"/>
+<text x="680.5" y="416.8" font-size="10.5" font-weight="600" text-anchor="middle" class="mbt mmono">implements</text>
+<rect x="592.0" y="403.0" width="42" height="20" rx="10.0" class="mbf" stroke-width="1.2"/>
+<text x="613.0" y="416.8" font-size="10.5" font-weight="600" text-anchor="middle" class="mbt mmono">uses</text>
+<rect x="537.0" y="403.0" width="49" height="20" rx="10.0" class="mbf" stroke-width="1.2"/>
+<text x="561.5" y="416.8" font-size="10.5" font-weight="600" text-anchor="middle" class="mbt mmono">calls</text>
+<text x="529" y="417" font-size="11.5" font-weight="400" text-anchor="end" class="mt mm">edges</text>
+<rect x="52" y="484" width="300" height="218" rx="8" class="mcard" stroke-width="1.5"/>
+<text x="66" y="503" font-size="11" font-weight="400" text-anchor="start" class="mt mm mmono">shapes/src/lib.rs</text>
+<path d="M52 512L352 512" class="mhl" stroke-width="1.2"/>
+<text x="78" y="532" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">2</text>
+<text x="88" y="532" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan>pub trait </tspan><tspan font-weight="600">Shape</tspan><tspan> {</tspan></text>
+<text x="78" y="550" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">7</text>
+<text x="88" y="550" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan>pub struct </tspan><tspan font-weight="600">Square</tspan><tspan> {</tspan></text>
+<rect x="53.5" y="555" width="297" height="18" rx="0" class="mbb"/>
+<text x="78" y="568" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">11</text>
+<text x="88" y="568" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan class="mbt" font-weight="600">impl Shape for Square</tspan><tspan> {</tspan></text>
+<text x="78" y="586" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">12</text>
+<text x="88" y="586" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan>    fn </tspan><tspan font-weight="600">area</tspan><tspan>(&amp;self) -&gt; f64 {</tspan></text>
+<rect x="53.5" y="591" width="297" height="18" rx="0" class="mbb"/>
+<text x="78" y="604" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">13</text>
+<text x="88" y="604" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan>        </tspan><tspan class="mbt" font-weight="600">square_of(self.side)</tspan></text>
+<text x="78" y="622" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">18</text>
+<text x="88" y="622" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan>pub fn </tspan><tspan font-weight="600">square_of</tspan><tspan>(x: f64) -&gt; f64 {</tspan></text>
+<rect x="53.5" y="627" width="297" height="18" rx="0" class="mbb"/>
+<text x="78" y="640" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">23</text>
+<text x="88" y="640" font-size="11" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan>pub fn </tspan><tspan font-weight="600">total_area</tspan><tspan class="mm">(… </tspan><tspan class="mbt" font-weight="600">dyn Shape</tspan><tspan class="mm"> …)</tspan></text>
+<path d="M52 652L352 652" class="mhl" stroke-width="1.2"/>
+<text x="66" y="670" font-size="11" font-weight="400" text-anchor="start" class="mt mm mmono">docs/squares.md</text>
+<rect x="53.5" y="677" width="297" height="18" rx="0" class="mob"/>
+<text x="78" y="690" font-size="10" font-weight="400" text-anchor="end" class="mt mm mmono">6</text>
+<text x="88" y="690" font-size="10.5" text-anchor="start" class="mt mmono" xml:space="preserve" style="white-space:pre"><tspan>See </tspan><tspan class="mot" font-weight="600">[[sym:shapes.src.lib.square_of]]</tspan><tspan>.</tspan></text>
+<path d="M364 593L401 593" class="mln" stroke-width="2" marker-end="url(#ma)"/>
+<rect x="414" y="484" width="104" height="40" rx="8" class="mnode" stroke-width="1.5"/>
+<text x="466.0" y="501" font-size="11.5" font-weight="600" text-anchor="middle" class="mt mmono">doc:squares</text>
+<text x="466.0" y="515" font-size="10" font-weight="400" text-anchor="middle" class="mt mm">squares.md:1-6</text>
+<rect x="610" y="484" width="96" height="40" rx="8" class="mnode" stroke-width="1.5"/>
+<text x="658.0" y="501" font-size="11.5" font-weight="600" text-anchor="middle" class="mt mmono">square_of</text>
+<text x="658.0" y="515" font-size="10" font-weight="400" text-anchor="middle" class="mt mm">lib.rs:18-20</text>
+<rect x="610" y="573" width="96" height="40" rx="8" class="mnode" stroke-width="1.5"/>
+<text x="658.0" y="590" font-size="11.5" font-weight="600" text-anchor="middle" class="mt mmono">Square.area</text>
+<text x="658.0" y="604" font-size="10" font-weight="400" text-anchor="middle" class="mt mm">lib.rs:12-14</text>
+<rect x="610" y="662" width="96" height="40" rx="8" class="mnode" stroke-width="1.5"/>
+<text x="658.0" y="679" font-size="11.5" font-weight="600" text-anchor="middle" class="mt mmono">Square</text>
+<text x="658.0" y="693" font-size="10" font-weight="400" text-anchor="middle" class="mt mm">lib.rs:7-9</text>
+<rect x="812" y="573" width="96" height="40" rx="8" class="mnode" stroke-width="1.5"/>
+<text x="860.0" y="590" font-size="11.5" font-weight="600" text-anchor="middle" class="mt mmono">total_area</text>
+<text x="860.0" y="604" font-size="10" font-weight="400" text-anchor="middle" class="mt mm">lib.rs:23-25</text>
+<rect x="812" y="662" width="96" height="40" rx="8" class="mnode" stroke-width="1.5"/>
+<text x="860.0" y="679" font-size="11.5" font-weight="600" text-anchor="middle" class="mt mmono">Shape</text>
+<text x="860.0" y="693" font-size="10" font-weight="400" text-anchor="middle" class="mt mm">lib.rs:2-4</text>
+<path d="M518 504L609 504" class="mol" stroke-width="1.8" marker-end="url(#mo)"/>
+<rect x="531.0" y="495.0" width="66" height="18" rx="9.0" class="mof" stroke-width="1.2"/>
+<text x="564.0" y="507.6" font-size="10" font-weight="600" text-anchor="middle" class="mot mmono">links_to</text>
+<path d="M658 573L658 525" class="mbl" stroke-width="1.8" marker-end="url(#mb)"/>
+<rect x="666.0" y="539.5" width="47" height="18" rx="9.0" class="mbf" stroke-width="1.2"/>
+<text x="689.5" y="552.1" font-size="10" font-weight="600" text-anchor="middle" class="mbt mmono">calls</text>
+<path d="M658 662L658 614" class="mbl" stroke-width="1.8" marker-end="url(#mb)"/>
+<rect x="666.0" y="628.5" width="103" height="18" rx="9.0" class="mbf" stroke-width="1.2"/>
+<text x="717.5" y="641.1" font-size="10" font-weight="600" text-anchor="middle" class="mbt mmono">defines_method</text>
+<path d="M706 682L811 682" class="mbl" stroke-width="1.8" marker-end="url(#mb)"/>
+<rect x="720.0" y="673.0" width="78" height="18" rx="9.0" class="mbf" stroke-width="1.2"/>
+<text x="759.0" y="685.6" font-size="10" font-weight="600" text-anchor="middle" class="mbt mmono">implements</text>
+<path d="M860 613L860 661" class="mbl" stroke-width="1.8" marker-end="url(#mb)"/>
+<rect x="811.0" y="628.5" width="41" height="18" rx="9.0" class="mbf" stroke-width="1.2"/>
+<text x="831.5" y="641.1" font-size="10" font-weight="600" text-anchor="middle" class="mbt mmono">uses</text>
+<text x="414" y="587" font-size="11" font-weight="400" text-anchor="start" class="mt mm">A doc can link to code.</text>
+<text x="414" y="603" font-size="11" font-weight="400" text-anchor="start" class="mt mm">A symbol's ID looks like</text>
+<text x="414" y="619" font-size="10" font-weight="600" text-anchor="start" class="mot mmono">sym:shapes.src.lib.square_of</text>
+<text x="908" y="500" font-size="11" font-weight="400" text-anchor="end" class="mt mm">inherits comes from a line like</text>
+<text x="908" y="516" font-size="10" font-weight="600" text-anchor="end" class="mbt mmono">class WideReport(Report):</text>
+<rect x="32" y="734" width="288" height="112" rx="10" class="mbox" stroke-width="1.5"/>
+<text x="48" y="760" font-size="13" font-weight="600" text-anchor="start" class="mt">A link resolves by id, name or path</text>
+<text x="48" y="781" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">[[retry policy]] is an alias. It reaches the</text>
+<text x="48" y="797" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">same node as [[doc:webhook-retries]].</text>
+<text x="48" y="813" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">A plain markdown link to a .md file counts</text>
+<text x="48" y="829" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">too. A link to nothing shows in jigh doctor.</text>
+<rect x="336" y="734" width="288" height="112" rx="10" class="mbox" stroke-width="1.5"/>
+<text x="352" y="760" font-size="13" font-weight="600" text-anchor="start" class="mt">Every node keeps its evidence</text>
+<text x="352" y="781" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">A file and a line range. Markdown is cut</text>
+<text x="352" y="797" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">into passages at its headings, so an</text>
+<text x="352" y="813" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">answer points at the exact lines, not at</text>
+<text x="352" y="829" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">a whole file.</text>
+<rect x="640" y="734" width="288" height="112" rx="10" class="mbox" stroke-width="1.5"/>
+<text x="656" y="760" font-size="13" font-weight="600" text-anchor="start" class="mt">Edges are walked both ways</text>
+<text x="656" y="781" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">jigh links shows what a node points at and</text>
+<text x="656" y="797" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">what points at it. jigh path finds a chain</text>
+<text x="656" y="813" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">between two nodes. jigh find adds one hop</text>
+<text x="656" y="829" font-size="11.5" font-weight="400" text-anchor="start" class="mt mm">from its best hits.</text>
+<text x="32" y="872" font-size="13" font-weight="400" text-anchor="start" class="mt mm">One SQLite graph file per scope, rebuilt from the files by jigh reindex. Drawn from JIGH's example vault and its test repository, shapes.</text>
+</svg>

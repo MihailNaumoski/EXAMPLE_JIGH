@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="rtitle rdesc">
+<title id="rtitle">Interrupted, not repeated</title><desc id="rdesc">A session runs jigh find and an edit, then the machine restarts during a git push; after the restart the push comes back as interrupted instead of running again, and the agent checks the remote and pushes once</desc>
+<style>
+.rbg{fill:#ffffff;stroke:#d0d7de}.rt{fill:#1f2328;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.rm{fill:#59636e}
+.rmono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.rbox{fill:#f6f8fa;stroke:#d0d7de}.rln{stroke:#8c959f;fill:none}.rar{fill:#8c959f}
+.rac{fill:#fff1e6;stroke:#e8590c}.ract{fill:#b8460a}.racl{stroke:#e8590c;fill:none}.racf{fill:#e8590c}
+.rok{fill:#e6f4ea;stroke:#2da44e}.rokt{fill:#1a7f37}.rwarn{fill:#fff8c5;stroke:#bf8700}.rwt{fill:#9a6700}
+.rbad{fill:#ffebe9;stroke:#cf222e}.rbadt{fill:#cf222e}.rbadf{fill:#cf222e}.rokf{fill:#2da44e}
+@media (prefers-color-scheme: dark){.rbg{fill:#0d1117;stroke:#3d444d}.rt{fill:#e6edf3}.rm{fill:#9198a1}
+.rbox{fill:#151b23;stroke:#3d444d}.rln{stroke:#656c76}.rar{fill:#656c76}.rac{fill:#3d1d0a;stroke:#f0883e}.ract{fill:#ffa657}
+.racl{stroke:#f0883e}.racf{fill:#f0883e}.rok{fill:#0f2a19;stroke:#2ea043}.rokt{fill:#3fb950}.rwarn{fill:#2e2507;stroke:#d29922}
+.rwt{fill:#e3b341}.rbad{fill:#3b1219;stroke:#f85149}.rbadt{fill:#ff7b72}.rbadf{fill:#f85149}.rokf{fill:#3fb950}}
+</style>
+<defs><marker id="ra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="rar"/></marker><marker id="rb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="racf"/></marker></defs>
+<rect x="0.75" y="0.75" width="958.5" height="348.5" rx="16" class="rbg" stroke-width="1.5"/>
+<text x="32" y="46" font-size="22" font-weight="600" text-anchor="start" class="rt">Interrupted, not repeated</text>
+<text x="32" y="72" font-size="14" font-weight="400" text-anchor="start" class="rt rm">A restart in the middle of a tool call never runs a side effect twice.</text>
+<rect x="32" y="116" width="146" height="58" rx="8" class="rok" stroke-width="1.5"/>
+<text x="105.0" y="141" font-size="14" font-weight="600" text-anchor="middle" class="rt">jigh find</text>
+<text x="105.0" y="160" font-size="11.5" font-weight="400" text-anchor="middle" class="rt rm">replay-safe</text>
+<rect x="206" y="116" width="146" height="58" rx="8" class="rok" stroke-width="1.5"/>
+<text x="279.0" y="141" font-size="14" font-weight="600" text-anchor="middle" class="rt">edit retry.ts</text>
+<text x="279.0" y="160" font-size="11.5" font-weight="400" text-anchor="middle" class="rt rm">checkpointed</text>
+<rect x="380" y="116" width="146" height="58" rx="8" class="rbad" stroke-width="1.5"/>
+<text x="453.0" y="141" font-size="14" font-weight="600" text-anchor="middle" class="rbadt">git push</text>
+<text x="453.0" y="160" font-size="11.5" font-weight="400" text-anchor="middle" class="rt rm">cut off mid-call</text>
+<rect x="600" y="116" width="168" height="58" rx="8" class="rwarn" stroke-width="1.5"/>
+<text x="684.0" y="141" font-size="14" font-weight="600" text-anchor="middle" class="rwt">git push</text>
+<text x="684.0" y="160" font-size="11.5" font-weight="400" text-anchor="middle" class="rt rm">comes back interrupted</text>
+<rect x="796" y="116" width="132" height="58" rx="8" class="rok" stroke-width="1.5"/>
+<text x="862.0" y="141" font-size="14" font-weight="600" text-anchor="middle" class="rokt">agent checks</text>
+<text x="862.0" y="160" font-size="11.5" font-weight="400" text-anchor="middle" class="rt rm">then pushes once</text>
+<path d="M178 145H204" class="rln" stroke-width="1.6" marker-end="url(#ra)"/>
+<path d="M352 145H378" class="rln" stroke-width="1.6" marker-end="url(#ra)"/>
+<path d="M768 145H794" class="rln" stroke-width="1.6" marker-end="url(#ra)"/>
+<path d="M526 145H598" class="rln" stroke-width="1.6" marker-end="url(#ra)" stroke-dasharray="5 5"/>
+<path d="M562 96V250" class="rln" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="562" y="268" font-size="12" font-weight="400" text-anchor="middle" class="rt rm">machine restarts</text>
+<path d="M32 214H928" class="rln" stroke-width="1.6"/>
+<rect x="100" y="209" width="10" height="10" rx="2" class="rokf"/>
+<rect x="274" y="209" width="10" height="10" rx="2" class="rokf"/>
+<rect x="679" y="209" width="10" height="10" rx="2" class="rokf"/>
+<rect x="857" y="209" width="10" height="10" rx="2" class="rokf"/>
+<text x="453" y="220" font-size="18" font-weight="600" text-anchor="middle" class="rbadt">×</text>
+<text x="32" y="306" font-size="13" font-weight="400" text-anchor="start" class="rt rm">Every step is committed to SQLite before anything is shown. A call with a start but no end</text>
+<text x="32" y="326" font-size="13" font-weight="400" text-anchor="start" class="rt rm">is reported as interrupted, so the agent decides what happens next instead of silently repeating it.</text>
+</svg>

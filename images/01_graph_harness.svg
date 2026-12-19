@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="htitle hdesc">
+<title id="htitle">JIGH: Jev Inside Graph Harness</title><desc id="hdesc">Claude Code, Pi or Codex asks one question; the jigh core routes it to a recipe, pulls candidates from the SQLite graph, Jev reranks them, and an evidence pack with file, line and reason goes back to the agent, while every run is checkpointed by the durable engine and waits in the inbox for approval</desc>
+<style>
+.hbg{fill:#ffffff;stroke:#d0d7de}.ht{fill:#1f2328;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.hm{fill:#59636e}
+.hmono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.hbox{fill:#f6f8fa;stroke:#d0d7de}.hln{stroke:#8c959f;fill:none}.har{fill:#8c959f}
+.hac{fill:#fff1e6;stroke:#e8590c}.hact{fill:#b8460a}.hacl{stroke:#e8590c;fill:none}.hacf{fill:#e8590c}
+.hok{fill:#e6f4ea;stroke:#2da44e}.hokt{fill:#1a7f37}.hwarn{fill:#fff8c5;stroke:#bf8700}.hwt{fill:#9a6700}
+.hbad{fill:#ffebe9;stroke:#cf222e}.hbadt{fill:#cf222e}.hbadf{fill:#cf222e}.hokf{fill:#2da44e}
+@media (prefers-color-scheme: dark){.hbg{fill:#0d1117;stroke:#3d444d}.ht{fill:#e6edf3}.hm{fill:#9198a1}
+.hbox{fill:#151b23;stroke:#3d444d}.hln{stroke:#656c76}.har{fill:#656c76}.hac{fill:#3d1d0a;stroke:#f0883e}.hact{fill:#ffa657}
+.hacl{stroke:#f0883e}.hacf{fill:#f0883e}.hok{fill:#0f2a19;stroke:#2ea043}.hokt{fill:#3fb950}.hwarn{fill:#2e2507;stroke:#d29922}
+.hwt{fill:#e3b341}.hbad{fill:#3b1219;stroke:#f85149}.hbadt{fill:#ff7b72}.hbadf{fill:#f85149}.hokf{fill:#3fb950}}
+</style>
+<defs><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="har"/></marker><marker id="hb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="hacf"/></marker></defs>
+<rect x="0.75" y="0.75" width="958.5" height="418.5" rx="16" class="hbg" stroke-width="1.5"/>
+<text x="32" y="46" font-size="22" font-weight="600" text-anchor="start" class="ht">JIGH · Jev Inside Graph Harness</text>
+<text x="32" y="72" font-size="14" font-weight="400" text-anchor="start" class="ht hm">The graph finds. Jev chooses. Your agent builds.</text>
+<text x="32" y="110" font-size="12" font-weight="400" text-anchor="start" class="ht hm">Your agents</text>
+<rect x="32" y="120" width="170" height="44" rx="10" class="hbox" stroke-width="1.5"/>
+<text x="117" y="148" font-size="15" font-weight="600" text-anchor="middle" class="ht">Claude Code</text>
+<rect x="32" y="176" width="170" height="44" rx="10" class="hbox" stroke-width="1.5"/>
+<text x="117" y="204" font-size="15" font-weight="600" text-anchor="middle" class="ht">Pi</text>
+<rect x="32" y="232" width="170" height="44" rx="10" class="hbox" stroke-width="1.5"/>
+<text x="117" y="260" font-size="15" font-weight="600" text-anchor="middle" class="ht">Codex</text>
+<path d="M202 198H266" class="hln" stroke-width="1.6" marker-end="url(#ha)"/>
+<text x="236" y="188" font-size="11.5" font-weight="400" text-anchor="middle" class="ht hm hmono">jigh find</text>
+<rect x="270" y="100" width="430" height="232" rx="10" class="hbox" stroke-width="1.5"/>
+<text x="290" y="126" font-size="15" font-weight="600" text-anchor="start" class="ht">JIGH core</text>
+<text x="684" y="126" font-size="11.5" font-weight="400" text-anchor="end" class="ht hm">one Rust service on your machine</text>
+<rect x="290" y="146" width="88" height="58" rx="8" class="hbox" stroke-width="1.5"/>
+<text x="334" y="170" font-size="14" font-weight="600" text-anchor="middle" class="ht">Router</text>
+<text x="334" y="190" font-size="11" font-weight="400" text-anchor="middle" class="ht hm">recipes first</text>
+<rect x="392" y="146" width="88" height="58" rx="8" class="hbox" stroke-width="1.5"/>
+<text x="436" y="170" font-size="14" font-weight="600" text-anchor="middle" class="ht">Graph</text>
+<text x="436" y="190" font-size="11" font-weight="400" text-anchor="middle" class="ht hm">SQLite</text>
+<rect x="494" y="146" width="88" height="58" rx="8" class="hac" stroke-width="1.5"/>
+<text x="538" y="170" font-size="14" font-weight="600" text-anchor="middle" class="hact">Jev</text>
+<text x="538" y="190" font-size="11" font-weight="400" text-anchor="middle" class="ht hm">rerank, pick</text>
+<rect x="596" y="146" width="88" height="58" rx="8" class="hbox" stroke-width="1.5"/>
+<text x="640" y="170" font-size="14" font-weight="600" text-anchor="middle" class="ht">Evidence</text>
+<text x="640" y="190" font-size="11" font-weight="400" text-anchor="middle" class="ht hm">file + line</text>
+<path d="M378 175H390" class="hln" stroke-width="1.6" marker-end="url(#ha)"/>
+<path d="M480 175H492" class="hln" stroke-width="1.6" marker-end="url(#ha)"/>
+<path d="M582 175H594" class="hln" stroke-width="1.6" marker-end="url(#ha)"/>
+<rect x="290" y="222" width="394" height="40" rx="8" class="hok" stroke-width="1.5"/>
+<text x="487" y="247" font-size="13" font-weight="600" text-anchor="middle" class="hokt">Durable engine · checkpointed, interrupted not repeated</text>
+<rect x="290" y="274" width="394" height="40" rx="8" class="hbox" stroke-width="1.5"/>
+<text x="487" y="299" font-size="13" font-weight="400" text-anchor="middle" class="ht">Inbox · you approve, ask or decline</text>
+<rect x="740" y="100" width="188" height="232" rx="10" class="hbox" stroke-width="1.5"/>
+<text x="756" y="126" font-size="14" font-weight="600" text-anchor="start" class="ht">Evidence pack</text>
+<text x="756" y="158" font-size="11.5" font-weight="400" text-anchor="start" class="ht hmono">rules/webhooks.md:12</text>
+<text x="756" y="175" font-size="11" font-weight="400" text-anchor="start" class="ht hm">rule · via recipe</text>
+<text x="756" y="206" font-size="11.5" font-weight="400" text-anchor="start" class="ht hmono">src/hooks/retry.ts:40</text>
+<text x="756" y="223" font-size="11" font-weight="400" text-anchor="start" class="ht hm">symbol · rerank 0.91</text>
+<text x="756" y="254" font-size="11.5" font-weight="400" text-anchor="start" class="ht hmono">lessons/429.md</text>
+<text x="756" y="271" font-size="11" font-weight="400" text-anchor="start" class="ht hm">lesson · used 4 times</text>
+<path d="M684 175H736" class="hln" stroke-width="1.6" marker-end="url(#ha)"/>
+<text x="756" y="312" font-size="11" font-weight="400" text-anchor="start" class="ht hm">under the token budget</text>
+<path d="M834 332V372H117V280" class="hln" stroke-width="1.6" marker-end="url(#ha)"/>
+<text x="476" y="392" font-size="12" font-weight="400" text-anchor="middle" class="ht hm">back to the agent, in one call</text>
+</svg>
